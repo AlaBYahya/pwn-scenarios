@@ -1,108 +1,103 @@
 {
-  "total_records": 38183,
+  "total_records": 37815,
   "records_per_chunk": 2000,
-  "chunk_count": 20,
-  "sha256": "628e37406b3ae90712224a06cc30b973df3aecad7e915e171903aeef1c672559",
+  "chunk_count": 19,
+  "sha256": "31e5b2ea588c9952b94b47ed14ed8fe908d5490e9ec4187c751067b8fe9edfcf",
   "chunks": [
     {
       "file": "scenarios.part001.jsonl",
       "records": 2000,
-      "bytes": 5894119
+      "bytes": 5893231
     },
     {
       "file": "scenarios.part002.jsonl",
       "records": 2000,
-      "bytes": 5900255
+      "bytes": 5900199
     },
     {
       "file": "scenarios.part003.jsonl",
       "records": 2000,
-      "bytes": 5884259
+      "bytes": 5885339
     },
     {
       "file": "scenarios.part004.jsonl",
       "records": 2000,
-      "bytes": 5860768
+      "bytes": 5860418
     },
     {
       "file": "scenarios.part005.jsonl",
       "records": 2000,
-      "bytes": 5822767
+      "bytes": 5824315
     },
     {
       "file": "scenarios.part006.jsonl",
       "records": 2000,
-      "bytes": 5850911
+      "bytes": 5850064
     },
     {
       "file": "scenarios.part007.jsonl",
       "records": 2000,
-      "bytes": 5989947
+      "bytes": 5986141
     },
     {
       "file": "scenarios.part008.jsonl",
       "records": 2000,
-      "bytes": 5945212
+      "bytes": 5930524
     },
     {
       "file": "scenarios.part009.jsonl",
       "records": 2000,
-      "bytes": 5928777
+      "bytes": 5921439
     },
     {
       "file": "scenarios.part010.jsonl",
       "records": 2000,
-      "bytes": 6013562
+      "bytes": 6014829
     },
     {
       "file": "scenarios.part011.jsonl",
       "records": 2000,
-      "bytes": 6090279
+      "bytes": 6103390
     },
     {
       "file": "scenarios.part012.jsonl",
       "records": 2000,
-      "bytes": 5847740
+      "bytes": 5774008
     },
     {
       "file": "scenarios.part013.jsonl",
       "records": 2000,
-      "bytes": 5407900
+      "bytes": 5378967
     },
     {
       "file": "scenarios.part014.jsonl",
       "records": 2000,
-      "bytes": 5379153
+      "bytes": 5374684
     },
     {
       "file": "scenarios.part015.jsonl",
       "records": 2000,
-      "bytes": 5415575
+      "bytes": 5405154
     },
     {
       "file": "scenarios.part016.jsonl",
       "records": 2000,
-      "bytes": 5390676
+      "bytes": 5535170
     },
     {
       "file": "scenarios.part017.jsonl",
       "records": 2000,
-      "bytes": 6092330
+      "bytes": 6068978
     },
     {
       "file": "scenarios.part018.jsonl",
       "records": 2000,
-      "bytes": 6036008
+      "bytes": 6037195
     },
     {
       "file": "scenarios.part019.jsonl",
-      "records": 2000,
-      "bytes": 6052043
-    },
-    {
-      "file": "scenarios.part020.jsonl",
-      "records": 183,
-      "bytes": 553596
+      "records": 1815,
+      "bytes": 5494881
     }
   ]
 }
